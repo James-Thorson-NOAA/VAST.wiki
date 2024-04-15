@@ -134,221 +134,229 @@ Finally, I list instances of peer-reviewed journal articles using `VAST` (or its
 
 5.	Bell, R.J., McManus, M.C., McNamee, J., Gartland, J., Galuardi, B., McGuire, C., 2021. Perspectives from the water: Utilizing fisher’s observations to inform SNE/MA windowpane science and management. Fish. Res. 243, 106090. https://doi.org/10.1016/j.fishres.2021.106090
 
-6.	Cao, J., Thorson, J.T., Richards, R.A., Chen, Y., 2017. Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 74, 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
+6.	Cacciapaglia, C., Brooks, E.N., Adams, C.F., Legault, C.M., Perretti, C.T., Hart, D., 2024. Developing workflow and diagnostics for model selection of a vector autoregressive spatiotemporal (VAST) model in comparison to design-based indices. Fish. Res. 275, 107009. https://doi.org/10.1016/j.fishres.2024.107009
 
-7.	Carroll, G., Holsman, K.K., Brodie, S., Thorson, J.T., Hazen, E.L., Bograd, S.J., Haltuch, M.A., Kotwicki, S., Samhouri, J., Spencer, P., Willis‐Norton, E., Selden, R.L., 2019. A review of methods for quantifying spatial predator–prey overlap. Glob. Ecol. Biogeogr. 28, 1561–1577. https://doi.org/10.1111/geb.12984
+7.	Cao, J., Thorson, J.T., Richards, R.A., Chen, Y., 2017. Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 74, 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
 
-8.	Charsley, A.R., Grüss, A., Thorson, J.T., Rudd, M.B., Crow, S.K., David, B., Williams, E.K., Hoyle, S.D., 2023. Catchment-scale stream network spatio-temporal models, applied to the freshwater stages of a diadromous fish species, longfin eel (Anguilla dieffenbachii). Fish. Res. 259, 106583. https://doi.org/10.1016/j.fishres.2022.106583
+8.	Carroll, G., Holsman, K.K., Brodie, S., Thorson, J.T., Hazen, E.L., Bograd, S.J., Haltuch, M.A., Kotwicki, S., Samhouri, J., Spencer, P., Willis‐Norton, E., Selden, R.L., 2019. A review of methods for quantifying spatial predator–prey overlap. Glob. Ecol. Biogeogr. 28, 1561–1577. https://doi.org/10.1111/geb.12984
 
-9.	Charsley, A.R., Sibanda, N., Hoyle, S.D., Crow, S.K., 2022. Comparing the performance of three common species distribution modelling frameworks for freshwater environments through application to eel species in New Zealand. Can. J. Fish. Aquat. Sci. https://doi.org/10.1139/cjfas-2022-0212
+9.	Charsley, A.R., Grüss, A., Thorson, J.T., Rudd, M.B., Crow, S.K., David, B., Williams, E.K., Hoyle, S.D., 2023. Catchment-scale stream network spatio-temporal models, applied to the freshwater stages of a diadromous fish species, longfin eel (Anguilla dieffenbachii). Fish. Res. 259, 106583. https://doi.org/10.1016/j.fishres.2022.106583
 
-10.	Chasco, B.E., Hunsicker, M.E., Jacobson, K.C., Welch, O.T., Morgan, C.A., Muhling, B.A., Harding, J.A., 2022. Evidence of Temperature-Driven Shifts in Market Squid Doryteuthis opalescens Densities and Distribution in the California Current Ecosystem. Mar. Coast. Fish. 14, e10190. https://doi.org/10.1002/mcf2.10190
+10.	Charsley, A.R., Sibanda, N., Hoyle, S.D., Crow, S.K., 2022. Comparing the performance of three common species distribution modelling frameworks for freshwater environments through application to eel species in New Zealand. Can. J. Fish. Aquat. Sci. https://doi.org/10.1139/cjfas-2022-0212
 
-11.	Chen, Y., Shan, X., Han, Q., Gorfine, H., Dai, F., Jin, X., 2022. Long-term changes in the spatio- temporal distribution of snailfish Liparis tanakae in the Yellow Sea under fishing and environmental changes. Front. Mar. Sci. https://doi.org/10.3389/fmars.2022.1024086
+11.	Chasco, B.E., Hunsicker, M.E., Jacobson, K.C., Welch, O.T., Morgan, C.A., Muhling, B.A., Harding, J.A., 2022. Evidence of Temperature-Driven Shifts in Market Squid Doryteuthis opalescens Densities and Distribution in the California Current Ecosystem. Mar. Coast. Fish. 14, e10190. https://doi.org/10.1002/mcf2.10190
 
-12.	Currie, J.C., Thorson, J.T., Sink, K.J., Atkinson, L.J., Fairweather, T.P., Winker, H., 2019. A novel approach to assess distribution trends from fisheries survey data. Fish. Res. 214, 98–109. https://doi.org/10.1016/j.fishres.2019.02.004
+12.	Chen, Y., Shan, X., Han, Q., Gorfine, H., Dai, F., Jin, X., 2022. Long-term changes in the spatio- temporal distribution of snailfish Liparis tanakae in the Yellow Sea under fishing and environmental changes. Front. Mar. Sci. https://doi.org/10.3389/fmars.2022.1024086
 
-13.	Dolder, P.J., Thorson, J.T., Minto, C., 2018. Spatial separation of catches in highly mixed fisheries. Sci. Rep. 8, 13886. https://doi.org/10.1038/s41598-018-31881-w
+13.	Currie, J.C., Thorson, J.T., Sink, K.J., Atkinson, L.J., Fairweather, T.P., Winker, H., 2019. A novel approach to assess distribution trends from fisheries survey data. Fish. Res. 214, 98–109. https://doi.org/10.1016/j.fishres.2019.02.004
 
-14.	Ducharme-Barth, N.D., Grüss, A., Vincent, M.T., Kiyofuji, H., Aoki, Y., Pilling, G., Hampton, J., Thorson, J.T., 2022. Impacts of fisheries-dependent spatial sampling patterns on catch-per-unit-effort standardization: A simulation study and fishery application. Fish. Res. 246, 106169. https://doi.org/10.1016/j.fishres.2021.106169
+14.	Dolder, P.J., Thorson, J.T., Minto, C., 2018. Spatial separation of catches in highly mixed fisheries. Sci. Rep. 8, 13886. https://doi.org/10.1038/s41598-018-31881-w
 
-15.	Duffy‐Anderson, J.T., Stabeno, P., Andrews, A.G., Cieciel, K., Deary, A., Farley, E., Fugate, C., Harpold, C., Heintz, R., Kimmel, D., Kuletz, K., Lamb, J., Paquin, M., Porter, S., Rogers, L., Spear, A., Yasumiishi, E., 2019. Responses of the Northern Bering Sea and Southeastern Bering Sea Pelagic Ecosystems Following Record-Breaking Low Winter Sea Ice. Geophys. Res. Lett. 46, 9833–9842. https://doi.org/10.1029/2019GL083396
+15.	Ducharme-Barth, N.D., Grüss, A., Vincent, M.T., Kiyofuji, H., Aoki, Y., Pilling, G., Hampton, J., Thorson, J.T., 2022. Impacts of fisheries-dependent spatial sampling patterns on catch-per-unit-effort standardization: A simulation study and fishery application. Fish. Res. 246, 106169. https://doi.org/10.1016/j.fishres.2021.106169
 
-16.	Eisner, L.B., Yasumiishi, E.M., Andrews, A.G., O’Leary, C.A., 2020. Large copepods as leading indicators of walleye pollock recruitment in the southeastern Bering Sea: Sample-Based and spatio-temporal model (VAST) results. Fish. Res. 232, 105720. https://doi.org/10.1016/j.fishres.2020.105720
+16.	Duffy‐Anderson, J.T., Stabeno, P., Andrews, A.G., Cieciel, K., Deary, A., Farley, E., Fugate, C., Harpold, C., Heintz, R., Kimmel, D., Kuletz, K., Lamb, J., Paquin, M., Porter, S., Rogers, L., Spear, A., Yasumiishi, E., 2019. Responses of the Northern Bering Sea and Southeastern Bering Sea Pelagic Ecosystems Following Record-Breaking Low Winter Sea Ice. Geophys. Res. Lett. 46, 9833–9842. https://doi.org/10.1029/2019GL083396
 
-17.	Elo, M., Kajanus, M.H., Tolvanen, J., Devictor, V., Forsman, J.T., Lehikoinen, A., Mönkkönen, M., Thorson, J.T., Vollstädt, M.G.R., Kivelä, S.M., 2023. Do large-scale associations in birds imply biotic interactions or environmental filtering? J. Biogeogr. 50, 169–182. https://doi.org/10.1111/jbi.14520
+17.	Eisner, L.B., Yasumiishi, E.M., Andrews, A.G., O’Leary, C.A., 2020. Large copepods as leading indicators of walleye pollock recruitment in the southeastern Bering Sea: Sample-Based and spatio-temporal model (VAST) results. Fish. Res. 232, 105720. https://doi.org/10.1016/j.fishres.2020.105720
 
-18.	Gao, J., Thorson, J.T., Szuwalski, C., Wang, H.-Y., 2020. Historical dynamics of the demersal fish community in the East and South China Seas. Mar. Freshw. Res. https://doi.org/10.1071/MF18472
+18.	Elo, M., Kajanus, M.H., Tolvanen, J., Devictor, V., Forsman, J.T., Lehikoinen, A., Mönkkönen, M., Thorson, J.T., Vollstädt, M.G.R., Kivelä, S.M., 2023. Do large-scale associations in birds imply biotic interactions or environmental filtering? J. Biogeogr. 50, 169–182. https://doi.org/10.1111/jbi.14520
 
-19.	Godefroid, M., Boldt, J.L., Thorson, J.T., Forrest, R., Gauthier, S., Flostrand, L., Ian Perry, R., Ross, A.R.S., Galbraith, M., 2019. Spatio-temporal models provide new insights on the biotic and abiotic drivers shaping Pacific Herring (Clupea pallasi) distribution. Prog. Oceanogr. 178, 102198. https://doi.org/10.1016/j.pocean.2019.102198
+19.	Farley, E.V., Yasumiishi, E.M., Murphy, J.M., Strasburger, W., Sewall, F., Howard, K., Garcia, S., Moss, J.H., 2024. Critical periods in the marine life history of juvenile western Alaska chum salmon in a changing climate. Mar. Ecol. Prog. Ser. 726, 149–160. https://doi.org/10.3354/meps14491
 
-20.	Goodman, M.C., Carroll, G., Brodie, S., Grüss, A., Thorson, J.T., Kotwicki, S., Holsman, K., Selden, R.L., Hazen, E.L., De Leo, G.A., 2022. Shifting fish distributions impact predation intensity in a sub-Arctic ecosystem. Ecography 2022, e06084. https://doi.org/10.1111/ecog.06084
+20.	Gao, J., Thorson, J.T., Szuwalski, C., Wang, H.-Y., 2020. Historical dynamics of the demersal fish community in the East and South China Seas. Mar. Freshw. Res. https://doi.org/10.1071/MF18472
 
-21.	Grüss, A., Biggs, C., Heyman, W.D., Erisman, B., 2018a. Prioritizing monitoring and conservation efforts for fish spawning aggregations in the U.S. Gulf of Mexico. Sci. Rep. 8, 8473. https://doi.org/10.1038/s41598-018-26898-0
+21.	Godefroid, M., Boldt, J.L., Thorson, J.T., Forrest, R., Gauthier, S., Flostrand, L., Ian Perry, R., Ross, A.R.S., Galbraith, M., 2019. Spatio-temporal models provide new insights on the biotic and abiotic drivers shaping Pacific Herring (Clupea pallasi) distribution. Prog. Oceanogr. 178, 102198. https://doi.org/10.1016/j.pocean.2019.102198
 
-22.	Grüss, A., Biggs, C.R., Heyman, W.D., Erisman, B., 2019a. Protecting juveniles, spawners or both: A practical statistical modelling approach for the design of marine protected areas. J. Appl. Ecol. 56, 2328–2339. https://doi.org/10.1111/1365-2664.13468
+22.	Goodman, M.C., Carroll, G., Brodie, S., Grüss, A., Thorson, J.T., Kotwicki, S., Holsman, K., Selden, R.L., Hazen, E.L., De Leo, G.A., 2022. Shifting fish distributions impact predation intensity in a sub-Arctic ecosystem. Ecography 2022, e06084. https://doi.org/10.1111/ecog.06084
 
-23.	Grüss, A., Drexler, M.D., Ainsworth, C.H., Babcock, E.A., Tarnecki, J.H., Love, M.S., 2018b. Producing Distribution Maps for a Spatially-Explicit Ecosystem Model Using Large Monitoring and Environmental Databases and a Combination of Interpolation and Extrapolation. Front. Mar. Sci. 5. https://doi.org/10.3389/fmars.2018.00016
+23.	Grüss, A., Biggs, C., Heyman, W.D., Erisman, B., 2018a. Prioritizing monitoring and conservation efforts for fish spawning aggregations in the U.S. Gulf of Mexico. Sci. Rep. 8, 8473. https://doi.org/10.1038/s41598-018-26898-0
 
-24.	Grüss, A., Drexler, M.D., Chancellor, E., Ainsworth, C.H., Gleason, J.S., Tirpak, J.M., Love, M.S., Babcock, E.A., 2019b. Representing species distributions in spatially-explicit ecosystem models from presence-only data. Fish. Res. 210, 89–105. https://doi.org/10.1016/j.fishres.2018.10.011
+24.	Grüss, A., Biggs, C.R., Heyman, W.D., Erisman, B., 2019a. Protecting juveniles, spawners or both: A practical statistical modelling approach for the design of marine protected areas. J. Appl. Ecol. 56, 2328–2339. https://doi.org/10.1111/1365-2664.13468
 
-25.	Grüss, A., Gao, J., Thorson, J.T., Rooper, C.N., Thompson, G., Boldt, J.L., Lauth, R., 2020a. Estimating synchronous changes in condition and density in eastern Bering Sea fishes. Mar. Ecol. Prog. Ser. 635, 169–185. https://doi.org/10.3354/meps13213
+25.	Grüss, A., Drexler, M.D., Chancellor, E., Ainsworth, C.H., Gleason, J.S., Tirpak, J.M., Love, M.S., Babcock, E.A., 2019b. Representing species distributions in spatially-explicit ecosystem models from presence-only data. Fish. Res. 210, 89–105. https://doi.org/10.1016/j.fishres.2018.10.011
 
-26.	Grüss, A., McKenzie, J.R., Lindegren, M., Bian, R., Hoyle, S.D., Devine, J.A., 2023a. Supporting a stock assessment with spatio-temporal models fitted to fisheries-dependent data. Fish. Res. 262, 106649. https://doi.org/10.1016/j.fishres.2023.106649
+26.	Grüss, A., Gao, J., Thorson, J.T., Rooper, C.N., Thompson, G., Boldt, J.L., Lauth, R., 2020a. Estimating synchronous changes in condition and density in eastern Bering Sea fishes. Mar. Ecol. Prog. Ser. 635, 169–185. https://doi.org/10.3354/meps13213
 
-27.	Grüss, A., Moore, B.R., Pinkerton, M.H., Devine, J.A., 2023b. Understanding the spatio-temporal abundance patterns of the major bycatch species groups in the Ross Sea region Antarctic toothfish (Dissostichus mawsoni) fishery. Fish. Res. 262, 106647. https://doi.org/10.1016/j.fishres.2023.106647
+27.	Grüss, A., McKenzie, J.R., Lindegren, M., Bian, R., Hoyle, S.D., Devine, J.A., 2023a. Supporting a stock assessment with spatio-temporal models fitted to fisheries-dependent data. Fish. Res. 262, 106649. https://doi.org/10.1016/j.fishres.2023.106649
 
-28.	Grüss, A., Perryman, H.A., Babcock, E.A., Sagarese, S.R., Thorson, J.T., Ainsworth, C.H., Anderson, E.J., Brennan, K., Campbell, M.D., Christman, M.C., Cross, S., Drexler, M.D., Marcus Drymon, J., Gardner, C.L., Hanisko, D.S., Hendon, J., Koenig, C.C., Love, M., Martinez-Andrade, F., Morris, J., Noble, B.T., Nuttall, M.A., Osborne, J., Pattengill-Semmens, C., Pollack, A.G., Sutton, T.T., Switzer, T.S., 2018c. Monitoring programs of the U.S. Gulf of Mexico: inventory, development and use of a large monitoring database to map fish and invertebrate spatial distributions. Rev. Fish Biol. Fish. 28, 667–691. https://doi.org/10.1007/s11160-018-9525-2
+28.	Grüss, A., Moore, B.R., Pinkerton, M.H., Devine, J.A., 2023b. Understanding the spatio-temporal abundance patterns of the major bycatch species groups in the Ross Sea region Antarctic toothfish (Dissostichus mawsoni) fishery. Fish. Res. 262, 106647. https://doi.org/10.1016/j.fishres.2023.106647
 
-29.	Grüss, A., Rose, K.A., Justić, D., Wang, L., 2020b. Making the most of available monitoring data: A grid-summarization method to allow for the combined use of monitoring data collected at random and fixed sampling stations. Fish. Res. 229, 105623. https://doi.org/10.1016/j.fishres.2020.105623
+29.	Grüss, A., Perryman, H.A., Babcock, E.A., Sagarese, S.R., Thorson, J.T., Ainsworth, C.H., Anderson, E.J., Brennan, K., Campbell, M.D., Christman, M.C., Cross, S., Drexler, M.D., Marcus Drymon, J., Gardner, C.L., Hanisko, D.S., Hendon, J., Koenig, C.C., Love, M., Martinez-Andrade, F., Morris, J., Noble, B.T., Nuttall, M.A., Osborne, J., Pattengill-Semmens, C., Pollack, A.G., Sutton, T.T., Switzer, T.S., 2018b. Monitoring programs of the U.S. Gulf of Mexico: inventory, development and use of a large monitoring database to map fish and invertebrate spatial distributions. Rev. Fish Biol. Fish. 28, 667–691. https://doi.org/10.1007/s11160-018-9525-2
 
-30.	Grüss, A., Thorson, J.T., 2019. Developing spatio-temporal models using multiple data types for evaluating population trends and habitat usage. ICES J. Mar. Sci. 76, 1748–1761. https://doi.org/10.1093/icesjms/fsz075
+30.	Grüss, A., Rose, K.A., Justić, D., Wang, L., 2020b. Making the most of available monitoring data: A grid-summarization method to allow for the combined use of monitoring data collected at random and fixed sampling stations. Fish. Res. 229, 105623. https://doi.org/10.1016/j.fishres.2020.105623
 
-31.	Grüss, A., Thorson, J.T., Anderson, O.F., O’Driscoll, R., Heller-Shipley, M., Goodman, S., n.d. Spatially-varying catchability for integrating research survey data with other data sources: case studies involving observer samples, industry-cooperative surveys, and predators-as-samplers. Can. J. Fish. Aquat. Sci.
+31.	Grüss, A., Thorson, J.T., 2019. Developing spatio-temporal models using multiple data types for evaluating population trends and habitat usage. ICES J. Mar. Sci. 76, 1748–1761. https://doi.org/10.1093/icesjms/fsz075
 
-32.	Grüss, A., Thorson, J.T., Babcock, E.A., Tarnecki, J.H., In press. Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES J. Mar. Sci. https://doi.org/10.1093/icesjms/fsx120
+32.	Grüss, A., Thorson, J.T., Anderson, O.F., O’Driscoll, R.L., Heller-Shipley, M., Goodman, S., 2023c. Spatially varying catchability for integrating research survey data with other data sources: case studies involving observer samples, industry-cooperative surveys, and predators as samplers. Can. J. Fish. Aquat. Sci. 80, 1595–1615. https://doi.org/10.1139/cjfas-2023-0051
 
-33.	Grüss, A., Thorson, J.T., Carroll, G., Ng, E.L., Holsman, K.K., Aydin, K., Kotwicki, S., Morzaria-Luna, H.N., Ainsworth, C.H., Thompson, K.A., 2020c. Spatio-temporal analyses of marine predator diets from data-rich and data-limited systems. Fish Fish. 21, 718–739. https://doi.org/10.1111/faf.12457
+33.	Grüss, A., Thorson, J.T., Babcock, E.A., Tarnecki, J.H., 2018c. Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES J. Mar. Sci. 75, 158–177. https://doi.org/10.1093/icesjms/fsx120
 
-34.	Grüss, A., Thorson, J.T., Sagarese, S.R., Babcock, E.A., Karnauskas, M., Walter, J.F., Drexler, M., 2017. Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fish. Res. 193, 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
+34.	Grüss, A., Thorson, J.T., Carroll, G., Ng, E.L., Holsman, K.K., Aydin, K., Kotwicki, S., Morzaria-Luna, H.N., Ainsworth, C.H., Thompson, K.A., 2020c. Spatio-temporal analyses of marine predator diets from data-rich and data-limited systems. Fish Fish. 21, 718–739. https://doi.org/10.1111/faf.12457
 
-35.	Grüss, A., Thorson, J.T., Stawitz, C.C., Reum, J.C.P., Rohan, S.K., Barnes, C.L., 2021. Synthesis of interannual variability in spatial demographic processes supports the strong influence of cold-pool extent on eastern Bering Sea walleye pollock (Gadus chalcogrammus). Prog. Oceanogr. 194, 102569. https://doi.org/10.1016/j.pocean.2021.102569
+35.	Grüss, A., Thorson, J.T., Sagarese, S.R., Babcock, E.A., Karnauskas, M., Walter, J.F., Drexler, M., 2017. Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fish. Res. 193, 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
 
-36.	Grüss, A., Walter, J.F., Babcock, E.A., Forrestal, F.C., Thorson, J.T., Lauretta, M.V., Schirripa, M.J., 2019c. Evaluation of the impacts of different treatments of spatio-temporal variation in catch-per-unit-effort standardization models. Fish. Res. 213, 75–93. https://doi.org/10.1016/j.fishres.2019.01.008
+36.	Grüss, A., Thorson, J.T., Stawitz, C.C., Reum, J.C.P., Rohan, S.K., Barnes, C.L., 2021. Synthesis of interannual variability in spatial demographic processes supports the strong influence of cold-pool extent on eastern Bering Sea walleye pollock (Gadus chalcogrammus). Prog. Oceanogr. 194, 102569. https://doi.org/10.1016/j.pocean.2021.102569
 
-37.	Guan, L., Chen, Y., Staples, K.W., Cao, J., Li, B., 2017. The influence of complex structure on the spatial dynamics of Atlantic cod (Gadus morhua) in the Gulf of Maine. ICES J. Mar. Sci. 74, 2379–2388. https://doi.org/10.1093/icesjms/fsx064
+37.	Grüss, A., Walter, J.F., Babcock, E.A., Forrestal, F.C., Thorson, J.T., Lauretta, M.V., Schirripa, M.J., 2019c. Evaluation of the impacts of different treatments of spatio-temporal variation in catch-per-unit-effort standardization models. Fish. Res. 213, 75–93. https://doi.org/10.1016/j.fishres.2019.01.008
 
-38.	Guan, L., Jin, X., Wu, Q., Shan, X., 2019. Statistical modelling for exploring diel vertical movements and spatial correlations of marine fish species: a supplementary tool to assess species interactions. ICES J. Mar. Sci. 76, 1776–1783. https://doi.org/10.1093/icesjms/fsz033
+38.	Guan, L., Chen, Y., Staples, K.W., Cao, J., Li, B., 2017. The influence of complex structure on the spatial dynamics of Atlantic cod (Gadus morhua) in the Gulf of Maine. ICES J. Mar. Sci. 74, 2379–2388. https://doi.org/10.1093/icesjms/fsx064
 
-39.	Guan, L., Shan, X., Jin, X., Gorfine, H., Yang, T., Li, Z., 2020. Evaluating spatio-temporal dynamics of multiple fisheries-targeted populations simultaneously: A case study of the Bohai Sea ecosystem in China. Ecol. Model. 422, 108987. https://doi.org/10.1016/j.ecolmodel.2020.108987
+39.	Guan, L., Jin, X., Wu, Q., Shan, X., 2019. Statistical modelling for exploring diel vertical movements and spatial correlations of marine fish species: a supplementary tool to assess species interactions. ICES J. Mar. Sci. 76, 1776–1783. https://doi.org/10.1093/icesjms/fsz033
 
-40.	Han, Q., Grüss, A., Shan, X., Jin, X., Thorson, J.T., 2021. Understanding patterns of distribution shifts and range expansion/contraction for small yellow croaker (Larimichthys polyactis) in the Yellow Sea. Fish. Oceanogr. 30, 69–84. https://doi.org/10.1111/fog.12503
+40.	Guan, L., Shan, X., Jin, X., Gorfine, H., Yang, T., Li, Z., 2020. Evaluating spatio-temporal dynamics of multiple fisheries-targeted populations simultaneously: A case study of the Bohai Sea ecosystem in China. Ecol. Model. 422, 108987. https://doi.org/10.1016/j.ecolmodel.2020.108987
 
-41.	Han, Q., Shan, X., Jin, X., Gorfine, H., 2023a. Contrasting stock status trends obtained from survey and fishery CPUE, taking Larimichthys polyactis in Yellow Sea Large Marine Ecosystem as an example. Ecol. Indic. 147, 110032. https://doi.org/10.1016/j.ecolind.2023.110032
+41.	Han, Q., Grüss, A., Shan, X., Jin, X., Thorson, J.T., 2021. Understanding patterns of distribution shifts and range expansion/contraction for small yellow croaker (Larimichthys polyactis) in the Yellow Sea. Fish. Oceanogr. 30, 69–84. https://doi.org/10.1111/fog.12503
 
-42.	Han, Q., Shan, X., Jin, X., Gorfine, H., 2023b. Overcoming gaps in a seasonal time series of Japanese anchovy abundance to analyse interannual trends. Ecol. Indic. 149, 110189. https://doi.org/10.1016/j.ecolind.2023.110189
+42.	Han, Q., Shan, X., Jin, X., Gorfine, H., 2023a. Contrasting stock status trends obtained from survey and fishery CPUE, taking Larimichthys polyactis in Yellow Sea Large Marine Ecosystem as an example. Ecol. Indic. 147, 110032. https://doi.org/10.1016/j.ecolind.2023.110032
 
-43.	Han, Q., Shan, X., Jin, X., Gorfine, H., Chen, Y., Su, C., 2022. Changes in distribution patterns for Larimichthys polyactis in response to multiple pressures in the Bohai Sea over the past four decades. Front. Mar. Sci.
+43.	Han, Q., Shan, X., Jin, X., Gorfine, H., 2023b. Overcoming gaps in a seasonal time series of Japanese anchovy abundance to analyse interannual trends. Ecol. Indic. 149, 110189. https://doi.org/10.1016/j.ecolind.2023.110189
 
-44.	Hansell, A.C., Becker, S.L., Cadrin, S.X., Lauretta, M., Walter III, J.F., Kerr, L.A., 2022. Spatio-temporal dynamics of bluefin tuna (Thunnus thynnus) in US waters of the northwest Atlantic. Fish. Res. 255, 106460. https://doi.org/10.1016/j.fishres.2022.106460
+44.	Han, Q., Shan, X., Jin, X., Gorfine, H., Chen, Y., Su, C., 2022. Changes in distribution patterns for Larimichthys polyactis in response to multiple pressures in the Bohai Sea over the past four decades. Front. Mar. Sci.
 
-45.	Hodgdon, C.T., Tanaka, K.R., Runnebaum, J., Cao, J., Chen, Y., 2020. A framework to incorporate environmental effects into stock assessments informed by fishery-independent surveys: a case study with American lobster (Homarus americanus). Can. J. Fish. Aquat. Sci. 77, 1700–1710. https://doi.org/10.1139/cjfas-2020-0076
+45.	Hansell, A.C., Becker, S.L., Cadrin, S.X., Lauretta, M., Walter III, J.F., Kerr, L.A., 2022. Spatio-temporal dynamics of bluefin tuna (Thunnus thynnus) in US waters of the northwest Atlantic. Fish. Res. 255, 106460. https://doi.org/10.1016/j.fishres.2022.106460
 
-46.	Hovel, R.A., Thorson, J.T., Carter, J.L., Quinn, T.P., 2017. Within-lake habitat heterogeneity mediates community response to warming trends. Ecology 98, 2333–2342. https://doi.org/10.1002/ecy.1944
+46.	Hodgdon, C.T., Tanaka, K.R., Runnebaum, J., Cao, J., Chen, Y., 2020. A framework to incorporate environmental effects into stock assessments informed by fishery-independent surveys: a case study with American lobster (Homarus americanus). Can. J. Fish. Aquat. Sci. 77, 1700–1710. https://doi.org/10.1139/cjfas-2020-0076
 
-47.	Hsu, J., Chang, Y.-J., Ducharme-Barth, N.D., 2022. Evaluation of the influence of spatial treatments on catch-per-unit-effort standardization: A fishery application and simulation study of Pacific saury in the Northwestern Pacific Ocean. Fish. Res. 255, 106440.
+47.	Hovel, R.A., Thorson, J.T., Carter, J.L., Quinn, T.P., 2017. Within-lake habitat heterogeneity mediates community response to warming trends. Ecology 98, 2333–2342. https://doi.org/10.1002/ecy.1944
 
-48.	Hsu, J., Chang, Y.-J., Kitakado, T., Kai, M., Li, B., Hashimoto, M., Hsieh, C., Kulik, V., Park, K.J., 2021. Evaluating the spatiotemporal dynamics of Pacific saury in the Northwestern Pacific Ocean by using a geostatistical modelling approach. Fish. Res. 235, 105821. https://doi.org/10.1016/j.fishres.2020.105821
+48.	Hsu, J., Chang, Y.-J., Ducharme-Barth, N.D., 2022. Evaluation of the influence of spatial treatments on catch-per-unit-effort standardization: A fishery application and simulation study of Pacific saury in the Northwestern Pacific Ocean. Fish. Res. 255, 106440.
 
-49.	Indivero, J., Essington, T.E., Ianelli, J.N., Thorson, J.T., 2023. Incorporating distribution shifts and spatio-temporal variation when estimating weight-at-age for stock assessments: a case study involving the Bering Sea pollock (Gadus chalcogrammus). ICES J. Mar. Sci. fsac236. https://doi.org/10.1093/icesjms/fsac236
+49.	Hsu, J., Chang, Y.-J., Kitakado, T., Kai, M., Li, B., Hashimoto, M., Hsieh, C., Kulik, V., Park, K.J., 2021. Evaluating the spatiotemporal dynamics of Pacific saury in the Northwestern Pacific Ocean by using a geostatistical modelling approach. Fish. Res. 235, 105821. https://doi.org/10.1016/j.fishres.2020.105821
 
-50.	Johnson, K.F., Thorson, J.T., Punt, A.E., 2019. Investigating the value of including depth during spatiotemporal index standardization. Fish. Res. 216, 126–137. https://doi.org/10.1016/j.fishres.2019.04.004
+50.	Indivero, J., Essington, T.E., Ianelli, J.N., Thorson, J.T., 2023. Incorporating distribution shifts and spatio-temporal variation when estimating weight-at-age for stock assessments: a case study involving the Bering Sea pollock (Gadus chalcogrammus). ICES J. Mar. Sci. fsac236. https://doi.org/10.1093/icesjms/fsac236
 
-51.	Kai, M., 2019. Spatio-temporal changes in catch rates of pelagic sharks caught by Japanese research and training vessels in the western and central North Pacific. Fish. Res. 216, 177–195. https://doi.org/10.1016/j.fishres.2019.02.015
+51.	Johnson, K.F., Thorson, J.T., Punt, A.E., 2019. Investigating the value of including depth during spatiotemporal index standardization. Fish. Res. 216, 126–137. https://doi.org/10.1016/j.fishres.2019.04.004
 
-52.	Kajanus, M.H., Forsman, J.T., Vollstädt, M.G.R., Devictor, V., Elo, M., Lehikoinen, A., Mönkkönen, M., Thorson, J.T., Kivelä, S.M., 2022. Titmice are a better indicator of bird density in Northern European than in Western European forests. Ecol. Evol. 12, e8479. https://doi.org/10.1002/ece3.8479
+52.	Kai, M., 2019. Spatio-temporal changes in catch rates of pelagic sharks caught by Japanese research and training vessels in the western and central North Pacific. Fish. Res. 216, 177–195. https://doi.org/10.1016/j.fishres.2019.02.015
 
-53.	Kakehi, S., Hashimoto, M., Naya, M., Ito, S., Miyamoto, H., Suyama, S., 2022. Reduced body weight of Pacific saury (Cololabis saira) causes delayed initiation of spawning migration. Fish. Oceanogr. 31, 319–332. https://doi.org/10.1111/fog.12579
+53.	Kajanus, M.H., Forsman, J.T., Vollstädt, M.G.R., Devictor, V., Elo, M., Lehikoinen, A., Mönkkönen, M., Thorson, J.T., Kivelä, S.M., 2022. Titmice are a better indicator of bird density in Northern European than in Western European forests. Ecol. Evol. 12, e8479. https://doi.org/10.1002/ece3.8479
 
-54.	Kanamori, Y., Nishijima, S., Okamura, H., Yukami, R., Watai, M., Takasuka, A., 2021. Spatio-temporal model reduces species misidentification bias of spawning eggs in stock assessment of spotted mackerel in the western North Pacific. Fish. Res. 236, 105825. https://doi.org/10.1016/j.fishres.2020.105825
+54.	Kakehi, S., Hashimoto, M., Naya, M., Ito, S., Miyamoto, H., Suyama, S., 2022. Reduced body weight of Pacific saury (Cololabis saira) causes delayed initiation of spawning migration. Fish. Oceanogr. 31, 319–332. https://doi.org/10.1111/fog.12579
 
-55.	Kanamori, Y., Takasuka, A., Nishijima, S., Okamura, H., 2019. Climate change shifts the spawning ground northward and extends the spawning period of chub mackerel in the western North Pacific. Mar. Ecol. Prog. Ser. 624, 155–166. https://doi.org/10.3354/meps13037
+55.	Kanamori, Y., Nishijima, S., Okamura, H., Yukami, R., Watai, M., Takasuka, A., 2021. Spatio-temporal model reduces species misidentification bias of spawning eggs in stock assessment of spotted mackerel in the western North Pacific. Fish. Res. 236, 105825. https://doi.org/10.1016/j.fishres.2020.105825
 
-56.	Kawauchi, Y., Yagi, Y., Yano, T., Fujiwara, K., 2023. Multi-decadal distribution changes of commercially important demersal species in the central-western Sea of Japan based on a multi-species spatiotemporal model. Reg. Stud. Mar. Sci. 61, 102899. https://doi.org/10.1016/j.rsma.2023.102899
+56.	Kanamori, Y., Takasuka, A., Nishijima, S., Okamura, H., 2019. Climate change shifts the spawning ground northward and extends the spawning period of chub mackerel in the western North Pacific. Mar. Ecol. Prog. Ser. 624, 155–166. https://doi.org/10.3354/meps13037
 
-57.	Lowman, B.A., Jones, A.W., Pessutti, J.P., Mercer, A.M., Manderson, J.P., Galuardi, B., 2021. Northern Shortfin Squid (Illex illecebrosus) Fishery Footprint on the Northeast US Continental Shelf. Front. Mar. Sci. 8. https://doi.org/10.3389/fmars.2021.631657
+57.	Kawauchi, Y., Yagi, Y., Yano, T., Fujiwara, K., 2023. Multi-decadal distribution changes of commercially important demersal species in the central-western Sea of Japan based on a multi-species spatiotemporal model. Reg. Stud. Mar. Sci. 61, 102899. https://doi.org/10.1016/j.rsma.2023.102899
 
-58.	Marshall, K.N., Duffy-Anderson, J.T., Ward, E.J., Anderson, S.C., Hunsicker, M.E., Williams, B.C., 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Prog. Oceanogr. 170, 134–145. https://doi.org/10.1016/j.pocean.2018.11.002
+58.	Lowman, B.A., Jones, A.W., Pessutti, J.P., Mercer, A.M., Manderson, J.P., Galuardi, B., 2021. Northern Shortfin Squid (Illex illecebrosus) Fishery Footprint on the Northeast US Continental Shelf. Front. Mar. Sci. 8. https://doi.org/10.3389/fmars.2021.631657
 
-59.	Maureaud, A.A., Frelat, R., Pécuchet, L., Shackell, N., Mérigot, B., Pinsky, M.L., Amador, K., Anderson, S.C., Arkhipkin, A., Auber, A., Barri, I., Bell, R.J., Belmaker, J., Beukhof, E., Camara, M.L., Guevara‐Carrasco, R., Choi, J., Christensen, H.T., Conner, J., Cubillos, L.A., Diadhiou, H.D., Edelist, D., Emblemsvåg, M., Ernst, B., Fairweather, T.P., Fock, H.O., Friedland, K.D., Garcia, C.B., Gascuel, D., Gislason, H., Goren, M., Guitton, J., Jouffre, D., Hattab, T., Hidalgo, M., Kathena, J.N., Knuckey, I., Kidé, S.O., Koen‐Alonso, M., Koopman, M., Kulik, V., León, J.P., Levitt‐Barmats, Y., Lindegren, M., Llope, M., Massiot‐Granier, F., Masski, H., McLean, M., Meissa, B., Mérillet, L., Mihneva, V., Nunoo, F.K.E., O’Driscoll, R., O’Leary, C.A., Petrova, E., Ramos, J.E., Refes, W., Román‐Marcote, E., Siegstad, H., Sobrino, I., Sólmundsson, J., Sonin, O., Spies, I., Steingrund, P., Stephenson, F., Stern, N., Tserkova, F., Tserpes, G., Tzanatos, E., Rijn, I. van, Zwieten, P.A.M. van, Vasilakopoulos, P., Yepsen, D.V., Ziegler, P., Thorson, J.T., 2021. Are we ready to track climate-driven shifts in marine species across international boundaries? - A global survey of scientific bottom trawl data. Glob. Change Biol. 27, 220–236. https://doi.org/10.1111/gcb.15404
+59.	Marshall, K.N., Duffy-Anderson, J.T., Ward, E.J., Anderson, S.C., Hunsicker, M.E., Williams, B.C., 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Prog. Oceanogr. 170, 134–145. https://doi.org/10.1016/j.pocean.2018.11.002
 
-60.	Mazur, M.D., Tanaka, K.R., Shank, B., Chang, J.-H., Hodgdon, C.T., Reardon, K.M., Friedland, K.D., Chen, Y., 2022. Incorporating spatial heterogeneity and environmental impacts into stock-recruitment relationships for Gulf of Maine lobster. ICES J. Mar. Sci. fsab266. https://doi.org/10.1093/icesjms/fsab266
+60.	Maureaud, A.A., Frelat, R., Pécuchet, L., Shackell, N., Mérigot, B., Pinsky, M.L., Amador, K., Anderson, S.C., Arkhipkin, A., Auber, A., Barri, I., Bell, R.J., Belmaker, J., Beukhof, E., Camara, M.L., Guevara‐Carrasco, R., Choi, J., Christensen, H.T., Conner, J., Cubillos, L.A., Diadhiou, H.D., Edelist, D., Emblemsvåg, M., Ernst, B., Fairweather, T.P., Fock, H.O., Friedland, K.D., Garcia, C.B., Gascuel, D., Gislason, H., Goren, M., Guitton, J., Jouffre, D., Hattab, T., Hidalgo, M., Kathena, J.N., Knuckey, I., Kidé, S.O., Koen‐Alonso, M., Koopman, M., Kulik, V., León, J.P., Levitt‐Barmats, Y., Lindegren, M., Llope, M., Massiot‐Granier, F., Masski, H., McLean, M., Meissa, B., Mérillet, L., Mihneva, V., Nunoo, F.K.E., O’Driscoll, R., O’Leary, C.A., Petrova, E., Ramos, J.E., Refes, W., Román‐Marcote, E., Siegstad, H., Sobrino, I., Sólmundsson, J., Sonin, O., Spies, I., Steingrund, P., Stephenson, F., Stern, N., Tserkova, F., Tserpes, G., Tzanatos, E., Rijn, I. van, Zwieten, P.A.M. van, Vasilakopoulos, P., Yepsen, D.V., Ziegler, P., Thorson, J.T., 2021. Are we ready to track climate-driven shifts in marine species across international boundaries? - A global survey of scientific bottom trawl data. Glob. Change Biol. 27, 220–236. https://doi.org/10.1111/gcb.15404
 
-61.	McClatchie, S., Gao, J., Drenkard, E.J., Thompson, A.R., Watson, W., Ciannelli, L., Bograd, S.J., Thorson, J.T., 2018. Interannual and Secular Variability of Larvae of Mesopelagic and Forage Fishes in the Southern California Current System. J. Geophys. Res. Oceans 123, 6277–6295. https://doi.org/10.1029/2018JC014011
+61.	Mazur, M.D., Tanaka, K.R., Shank, B., Chang, J.-H., Hodgdon, C.T., Reardon, K.M., Friedland, K.D., Chen, Y., 2022. Incorporating spatial heterogeneity and environmental impacts into stock-recruitment relationships for Gulf of Maine lobster. ICES J. Mar. Sci. fsab266. https://doi.org/10.1093/icesjms/fsab266
 
-62.	McGowan, D., Horne, J., Rogers, L., 2019. Effects of temperature on the distribution and density of capelin in the Gulf of Alaska. Mar. Ecol. Prog. Ser. https://doi.org/10.3354/meps12966
+62.	McClatchie, S., Gao, J., Drenkard, E.J., Thompson, A.R., Watson, W., Ciannelli, L., Bograd, S.J., Thorson, J.T., 2018. Interannual and Secular Variability of Larvae of Mesopelagic and Forage Fishes in the Southern California Current System. J. Geophys. Res. Oceans 123, 6277–6295. https://doi.org/10.1029/2018JC014011
 
-63.	McGowan, D.W., Horne, J.K., Thorson, J.T., Zimmermann, M., 2019. Influence of environmental factors on capelin distributions in the Gulf of Alaska. Deep Sea Res. Part II Top. Stud. Oceanogr., Understanding Ecosystem Processes in the Gulf of Alaska: Volume 2 165, 238–254. https://doi.org/10.1016/j.dsr2.2017.11.018
+63.	McGowan, D., Horne, J., Rogers, L., 2019. Effects of temperature on the distribution and density of capelin in the Gulf of Alaska. Mar. Ecol. Prog. Ser. https://doi.org/10.3354/meps12966
 
-64.	Minte-Vera, C.V., Maunder, M.N., Aires-da-Silva, A.M., 2021. Auxiliary diagnostic analyses used to detect model misspecification and highlight potential solutions in stock assessments: application to yellowfin tuna in the eastern Pacific Ocean. ICES J. Mar. Sci. 78, 3521–3537. https://doi.org/10.1093/icesjms/fsab213
+64.	McGowan, D.W., Horne, J.K., Thorson, J.T., Zimmermann, M., 2019. Influence of environmental factors on capelin distributions in the Gulf of Alaska. Deep Sea Res. Part II Top. Stud. Oceanogr., Understanding Ecosystem Processes in the Gulf of Alaska: Volume 2 165, 238–254. https://doi.org/10.1016/j.dsr2.2017.11.018
 
-65.	Monnahan, C.C., Thorson, J.T., Kotwicki, S., Lauffenburger, N., Ianelli, J.N., Punt, A.E., 2021. Incorporating vertical distribution in index standardization accounts for spatiotemporal availability to acoustic and bottom trawl gear for semi-pelagic species. ICES J. Mar. Sci. https://doi.org/10.1093/icesjms/fsab085
+65.	Minte-Vera, C.V., Maunder, M.N., Aires-da-Silva, A.M., 2021. Auxiliary diagnostic analyses used to detect model misspecification and highlight potential solutions in stock assessments: application to yellowfin tuna in the eastern Pacific Ocean. ICES J. Mar. Sci. 78, 3521–3537. https://doi.org/10.1093/icesjms/fsab213
 
-66.	Mormede, S., Parker, S.J., Pinkerton, M.H., 2020. Comparing spatial distribution modelling of fisheries data with single-area or spatially-explicit integrated population models, a case study of toothfish in the Ross Sea region. Fish. Res. 221, 105381. https://doi.org/10.1016/j.fishres.2019.105381
+66.	Monnahan, C.C., Thorson, J.T., Kotwicki, S., Lauffenburger, N., Ianelli, J.N., Punt, A.E., 2021. Incorporating vertical distribution in index standardization accounts for spatiotemporal availability to acoustic and bottom trawl gear for semi-pelagic species. ICES J. Mar. Sci. https://doi.org/10.1093/icesjms/fsab085
 
-67.	Ng, E.L., Deroba, J.J., Essington, T.E., Grüss, A., Smith, B.E., Thorson, J.T., 2021. Predator stomach contents can provide accurate indices of prey biomass. ICES J. Mar. Sci. https://doi.org/10.1093/icesjms/fsab026
+67.	Mormede, S., Parker, S.J., Pinkerton, M.H., 2020. Comparing spatial distribution modelling of fisheries data with single-area or spatially-explicit integrated population models, a case study of toothfish in the Ross Sea region. Fish. Res. 221, 105381. https://doi.org/10.1016/j.fishres.2019.105381
 
-68.	O’Leary, C.A., DeFilippo, L.B., Thorson, J.T., Kotwicki, S., Hoff, G.R., Kulik, V.V., Ianelli, J.N., Punt, A.E., 2022. Understanding transboundary stocks’ availability by combining multiple fisheries-independent surveys and oceanographic conditions in spatiotemporal models. ICES J. Mar. Sci. 79, 1063–1074. https://doi.org/10.1093/icesjms/fsac046
+68.	Ng, E.L., Deroba, J.J., Essington, T.E., Grüss, A., Smith, B.E., Thorson, J.T., 2021. Predator stomach contents can provide accurate indices of prey biomass. ICES J. Mar. Sci. https://doi.org/10.1093/icesjms/fsab026
 
-69.	O’Leary, C.A., Thorson, J.T., Ianelli, J.N., Kotwicki, S., 2020. Adapting to climate-driven distribution shifts using model-based indices and age composition from multiple surveys in the walleye pollock (Gadus chalcogrammus) stock assessment. Fish. Oceanogr. 29, 541–557. https://doi.org/10.1111/fog.12494
+69.	O’Leary, C.A., DeFilippo, L.B., Thorson, J.T., Kotwicki, S., Hoff, G.R., Kulik, V.V., Ianelli, J.N., Punt, A.E., 2022. Understanding transboundary stocks’ availability by combining multiple fisheries-independent surveys and oceanographic conditions in spatiotemporal models. ICES J. Mar. Sci. 79, 1063–1074. https://doi.org/10.1093/icesjms/fsac046
 
-70.	Olmos, M., Ianelli, J., Ciannelli, L., Spies, I., McGilliard, C.R., Thorson, J.T., 2023. Estimating climate-driven phenology shifts and survey availability using fishery-dependent data. Prog. Oceanogr. 215, 103035. https://doi.org/10.1016/j.pocean.2023.103035
+70.	O’Leary, C.A., Thorson, J.T., Ianelli, J.N., Kotwicki, S., 2020. Adapting to climate-driven distribution shifts using model-based indices and age composition from multiple surveys in the walleye pollock (Gadus chalcogrammus) stock assessment. Fish. Oceanogr. 29, 541–557. https://doi.org/10.1111/fog.12494
 
-71.	Omori, K.L., Thorson, J.T., 2022. Identifying species complexes based on spatial and temporal clustering from joint dynamic species distribution models. ICES J. Mar. Sci. fsac015. https://doi.org/10.1093/icesjms/fsac015
+71.	Olmos, M., Ianelli, J., Ciannelli, L., Spies, I., McGilliard, C.R., Thorson, J.T., 2023. Estimating climate-driven phenology shifts and survey availability using fishery-dependent data. Prog. Oceanogr. 215, 103035. https://doi.org/10.1016/j.pocean.2023.103035
 
-72.	Oyafuso, Z.S., Barnett, L.A.K., Kotwicki, S., 2021. Incorporating spatiotemporal variability in multispecies survey design optimization addresses trade-offs in uncertainty. ICES J. Mar. Sci. 78, 1288–1300. https://doi.org/10.1093/icesjms/fsab038
+72.	Omori, K.L., Thorson, J.T., 2022. Identifying species complexes based on spatial and temporal clustering from joint dynamic species distribution models. ICES J. Mar. Sci. fsac015. https://doi.org/10.1093/icesjms/fsac015
 
-73.	Oyafuso, Z.S., Barnett, L.A.K., Siple, M.C., Cooper, D.W., Kotwicki, S., 2023. Evaluating potential changes to the US Chukchi Sea bottom trawl survey design via simulation testing. Front. Mar. Sci. https://doi.org/10.3389/fmars.2023.1214526
+73.	Oyafuso, Z.S., Barnett, L.A.K., Kotwicki, S., 2021. Incorporating spatiotemporal variability in multispecies survey design optimization addresses trade-offs in uncertainty. ICES J. Mar. Sci. 78, 1288–1300. https://doi.org/10.1093/icesjms/fsab038
 
-74.	Perretti, C.T., Thorson, J.T., 2019. Spatio-temporal dynamics of summer flounder (Paralichthys dentatus) on the Northeast US shelf. Fish. Res. 215, 62–68. https://doi.org/10.1016/j.fishres.2019.03.006
+74.	Oyafuso, Z.S., Barnett, L.A.K., Siple, M.C., Cooper, D.W., Kotwicki, S., 2023. Evaluating potential changes to the US Chukchi Sea bottom trawl survey design via simulation testing. Front. Mar. Sci. 10.
 
-75.	Robertson, M.D., Gao, J., Regular, P.M., Morgan, M.J., Zhang, F., 2021. Lagged recovery of fish spatial distributions following a cold-water perturbation. Sci. Rep. 11, 9513. https://doi.org/10.1038/s41598-021-89066-x
+75.	Perretti, C.T., Thorson, J.T., 2019. Spatio-temporal dynamics of summer flounder (Paralichthys dentatus) on the Northeast US shelf. Fish. Res. 215, 62–68. https://doi.org/10.1016/j.fishres.2019.03.006
 
-76.	Runnebaum, J., Guan, L., Cao, J., O’Brien, L., Chen, Y., 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 75, 1784–1797. https://doi.org/10.1139/cjfas-2017-0316
+76.	Robertson, M.D., Gao, J., Regular, P.M., Morgan, M.J., Zhang, F., 2021. Lagged recovery of fish spatial distributions following a cold-water perturbation. Sci. Rep. 11, 9513. https://doi.org/10.1038/s41598-021-89066-x
 
-77.	Runnebaum, J., Tanaka, K.R., Guan, L., Cao, J., OBrien, L., Chen, Y., 2020. Predicting bycatch hotspots based on suitable habitat derived from fishery-independent data. Mar. Ecol. Prog. Ser. 641, 159–175. https://doi.org/10.3354/meps13302
+77.	Runnebaum, J., Guan, L., Cao, J., O’Brien, L., Chen, Y., 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 75, 1784–1797. https://doi.org/10.1139/cjfas-2017-0316
 
-78.	Satoh, K., Xu, H., Minte-Vera, C.V., Maunder, M.N., Kitakado, T., 2021. Size-specific spatiotemporal dynamics of bigeye tuna (Thunnus obesus) caught by the longline fishery in the eastern Paciﬁc Ocean. Fish. Res. 243, 106065. https://doi.org/10.1016/j.fishres.2021.106065
+78.	Runnebaum, J., Tanaka, K.R., Guan, L., Cao, J., OBrien, L., Chen, Y., 2020. Predicting bycatch hotspots based on suitable habitat derived from fishery-independent data. Mar. Ecol. Prog. Ser. 641, 159–175. https://doi.org/10.3354/meps13302
 
-79.	Sculley, M.L., Brodziak, J., 2020. Quantifying the distribution of swordfish (Xiphias gladius) density in the Hawaii-based longline fishery. Fish. Res. 230, 105638. https://doi.org/10.1016/j.fishres.2020.105638
+79.	Santa Cruz, F., Parada Véliz, C., Haltuch, M., Wallace, J., Cornejo-Guzmá, S., Curchitser, E., 2023. Petrale sole transboundary connectivity and settlement success: a biophysical approach. Front. Mar. Sci. 10, 1155227. https://doi.org/10.3389/fmars.2023.1155227
 
-80.	Selden, R.L., Thorson, J.T., Samhouri, J.F., Bograd, S.J., Brodie, S., Carroll, G., Haltuch, M.A., Hazen, E.L., Holsman, K.K., Pinsky, M.L., Tolimieri, N., Willis-Norton, E., 2020. Coupled changes in biomass and distribution drive trends in availability of fish stocks to US West Coast ports. ICES J. Mar. Sci. 77, 188–199. https://doi.org/10.1093/icesjms/fsz211
+80.	Satoh, K., Xu, H., Minte-Vera, C.V., Maunder, M.N., Kitakado, T., 2021. Size-specific spatiotemporal dynamics of bigeye tuna (Thunnus obesus) caught by the longline fishery in the eastern Paciﬁc Ocean. Fish. Res. 243, 106065. https://doi.org/10.1016/j.fishres.2021.106065
 
-81.	Smart, T.I., Bubley, W.J., Glasgow, D.M., Reichert, M.J.M., 2020. Spatial Distribution Changes and Habitat Use in Red Porgy in Waters off the Southeast U.S. Atlantic Coast. Mar. Coast. Fish. 12, 381–394. https://doi.org/10.1002/mcf2.10135
+81.	Sculley, M.L., Brodziak, J., 2020. Quantifying the distribution of swordfish (Xiphias gladius) density in the Hawaii-based longline fishery. Fish. Res. 230, 105638. https://doi.org/10.1016/j.fishres.2020.105638
 
-82.	Stevenson, D.E., Kotwicki, S., Thorson, J.T., Correa, G.M., Buckley, T., 2022. The influence of age and cohort on the distribution of walleye pollock (Gadus chalcogrammus) in the eastern Bering Sea. Can. J. Fish. Aquat. Sci. 79, 1934–1949. https://doi.org/10.1139/cjfas-2021-0300
+82.	Selden, R.L., Thorson, J.T., Samhouri, J.F., Bograd, S.J., Brodie, S., Carroll, G., Haltuch, M.A., Hazen, E.L., Holsman, K.K., Pinsky, M.L., Tolimieri, N., Willis-Norton, E., 2020. Coupled changes in biomass and distribution drive trends in availability of fish stocks to US West Coast ports. ICES J. Mar. Sci. 77, 188–199. https://doi.org/10.1093/icesjms/fsz211
 
-83.	Thorson, J.T., 2022. Development and simulation testing for a new approach to density dependence in species distribution models. ICES J. Mar. Sci. 79, 117–128. https://doi.org/10.1093/icesjms/fsab247
+83.	Smart, T.I., Bubley, W.J., Glasgow, D.M., Reichert, M.J.M., 2020. Spatial Distribution Changes and Habitat Use in Red Porgy in Waters off the Southeast U.S. Atlantic Coast. Mar. Coast. Fish. 12, 381–394. https://doi.org/10.1002/mcf2.10135
 
-84.	Thorson, J.T., 2019a. Guidance for decisions using the Vector Autoregressive Spatio-Temporal (VAST) package in stock, ecosystem, habitat and climate assessments. Fish. Res. 210, 143–161. https://doi.org/10.1016/j.fishres.2018.10.013
+84.	Stevenson, D.E., Kotwicki, S., Thorson, J.T., Correa, G.M., Buckley, T., 2022. The influence of age and cohort on the distribution of walleye pollock (Gadus chalcogrammus) in the eastern Bering Sea. Can. J. Fish. Aquat. Sci. 79, 1934–1949. https://doi.org/10.1139/cjfas-2021-0300
 
-85.	Thorson, J.T., 2019b. Measuring the impact of oceanographic indices on species distribution shifts: The spatially varying effect of cold-pool extent in the eastern Bering Sea. Limnol. Oceanogr. 64, 2632–2645. https://doi.org/10.1002/lno.11238
+85.	Thorson, J.T., 2022. Development and simulation testing for a new approach to density dependence in species distribution models. ICES J. Mar. Sci. 79, 117–128. https://doi.org/10.1093/icesjms/fsab247
 
-86.	Thorson, J.T., 2018. Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Can. J. Fish. Aquat. Sci. 75, 1369–1382. https://doi.org/10.1139/cjfas-2017-0266
+86.	Thorson, J.T., 2019a. Guidance for decisions using the Vector Autoregressive Spatio-Temporal (VAST) package in stock, ecosystem, habitat and climate assessments. Fish. Res. 210, 143–161. https://doi.org/10.1016/j.fishres.2018.10.013
 
-87.	Thorson, J.T., 2015. Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Mar. Ecol. Prog. Ser. 526, 101–112. https://doi.org/10.3354/meps11204
+87.	Thorson, J.T., 2019b. Measuring the impact of oceanographic indices on species distribution shifts: The spatially varying effect of cold-pool extent in the eastern Bering Sea. Limnol. Oceanogr. 64, 2632–2645. https://doi.org/10.1002/lno.11238
 
-88.	Thorson, James T, Adams, C.F., Brooks, E.N., Eisner, L.B., Kimmel, D.G., Legault, C.M., Rogers, L.A., Yasumiishi, E.M., 2020. Seasonal and interannual variation in spatio-temporal models for index standardization and phenology studies. ICES J. Mar. Sci. 77, 1879–1892. https://doi.org/10.1093/icesjms/fsaa074
+88.	Thorson, J.T., 2018. Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Can. J. Fish. Aquat. Sci. 75, 1369–1382. https://doi.org/10.1139/cjfas-2017-0266
 
-89.	Thorson, J.T., Adams, G., Holsman, K., 2019. Spatio-temporal models of intermediate complexity for ecosystem assessments: A new tool for spatial fisheries management. Fish Fish. 20, 1083–1099. https://doi.org/10.1111/faf.12398
+89.	Thorson, J.T., 2015. Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Mar. Ecol. Prog. Ser. 526, 101–112. https://doi.org/10.3354/meps11204
 
-90.	Thorson, J.T., Arimitsu, M.L., Barnett, L.A.K., Cheng, W., Eisner, L.B., Haynie, A.C., Hermann, A.J., Holsman, K., Kimmel, D.G., Lomas, M.W., Richar, J., Siddon, E.C., 2021a. Forecasting community reassembly using climate-linked spatio-temporal ecosystem models. Ecography 44, 612–625. https://doi.org/10.1111/ecog.05471
+90.	Thorson, James T, Adams, C.F., Brooks, E.N., Eisner, L.B., Kimmel, D.G., Legault, C.M., Rogers, L.A., Yasumiishi, E.M., 2020. Seasonal and interannual variation in spatio-temporal models for index standardization and phenology studies. ICES J. Mar. Sci. 77, 1879–1892. https://doi.org/10.1093/icesjms/fsaa074
 
-91.	Thorson, J.T., Barnes, C.L., Friedman, S.T., Morano, J.L., Siple, M.C., 2023. Spatially varying coefficients can improve parsimony and descriptive power for species distribution models. Ecography 2023, e06510. https://doi.org/10.1111/ecog.06510
+91.	Thorson, J.T., Adams, G., Holsman, K., 2019. Spatio-temporal models of intermediate complexity for ecosystem assessments: A new tool for spatial fisheries management. Fish Fish. 20, 1083–1099. https://doi.org/10.1111/faf.12398
 
-92.	Thorson, J.T., Barnett, L.A.K., 2017. Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES J. Mar. Sci. 74, 1311–1321. https://doi.org/10.1093/icesjms/fsw193
+92.	Thorson, J.T., Arimitsu, M.L., Barnett, L.A.K., Cheng, W., Eisner, L.B., Haynie, A.C., Hermann, A.J., Holsman, K., Kimmel, D.G., Lomas, M.W., Richar, J., Siddon, E.C., 2021a. Forecasting community reassembly using climate-linked spatio-temporal ecosystem models. Ecography 44, 612–625. https://doi.org/10.1111/ecog.05471
 
-93.	Thorson, James T., Bryan, M.D., Hulson, P.-J.F., Xu, H., Punt, A.E., 2020a. Simulation testing a new multi-stage process to measure the effect of increased sampling effort on effective sample size for age and length data. ICES J. Mar. Sci. 77, 1728–1737. https://doi.org/10.1093/icesjms/fsaa036
+93.	Thorson, J.T., Barnes, C.L., Friedman, S.T., Morano, J.L., Siple, M.C., 2023. Spatially varying coefficients can improve parsimony and descriptive power for species distribution models. Ecography 2023, e06510. https://doi.org/10.1111/ecog.06510
 
-94.	Thorson, James T., Ciannelli, L., Litzow, M.A., 2020b. Defining indices of ecosystem variability using biological samples of fish communities: A generalization of empirical orthogonal functions. Prog. Oceanogr. 181, 102244. https://doi.org/10.1016/j.pocean.2019.102244
+94.	Thorson, J.T., Barnett, L.A.K., 2017. Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES J. Mar. Sci. 74, 1311–1321. https://doi.org/10.1093/icesjms/fsw193
 
-95.	Thorson, J.T., Cunningham, C.J., Jorgensen, E., Havron, A., Hulson, P.-J.F., Monnahan, C.C., von Szalay, P., 2021b. The surprising sensitivity of index scale to delta-model assumptions: Recommendations for model-based index standardization. Fish. Res. 233, 105745. https://doi.org/10.1016/j.fishres.2020.105745
+95.	Thorson, James T., Bryan, M.D., Hulson, P.-J.F., Xu, H., Punt, A.E., 2020a. Simulation testing a new multi-stage process to measure the effect of increased sampling effort on effective sample size for age and length data. ICES J. Mar. Sci. 77, 1728–1737. https://doi.org/10.1093/icesjms/fsaa036
 
-96.	Thorson, J.T., Fonner, R., Haltuch, M.A., Ono, K., Winker, H., 2017a. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. 74, 1794–1807. https://doi.org/10.1139/cjfas-2015-0598
+96.	Thorson, James T., Ciannelli, L., Litzow, M.A., 2020b. Defining indices of ecosystem variability using biological samples of fish communities: A generalization of empirical orthogonal functions. Prog. Oceanogr. 181, 102244. https://doi.org/10.1016/j.pocean.2019.102244
 
-97.	Thorson, J.T., Haltuch, M.A., 2018. Spatiotemporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Can. J. Fish. Aquat. Sci. 76, 401–414. https://doi.org/10.1139/cjfas-2018-0015
+97.	Thorson, J.T., Cunningham, C.J., Jorgensen, E., Havron, A., Hulson, P.-J.F., Monnahan, C.C., von Szalay, P., 2021b. The surprising sensitivity of index scale to delta-model assumptions: Recommendations for model-based index standardization. Fish. Res. 233, 105745. https://doi.org/10.1016/j.fishres.2020.105745
 
-98.	Thorson, J.T., Ianelli, J.N., Kotwicki, S., 2017b. The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish Fish. 18, 1073–1084. https://doi.org/10.1111/faf.12225
+98.	Thorson, J.T., Fonner, R., Haltuch, M.A., Ono, K., Winker, H., 2017a. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. 74, 1794–1807. https://doi.org/10.1139/cjfas-2015-0598
 
-99.	Thorson, J.T., Ianelli, J.N., Larsen, E.A., Ries, L., Scheuerell, M.D., Szuwalski, C., Zipkin, E.F., 2016a. Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Glob. Ecol. Biogeogr. 25, 1144–1158. https://doi.org/10.1111/geb.12464
+99.	Thorson, J.T., Haltuch, M.A., 2018. Spatiotemporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Can. J. Fish. Aquat. Sci. 76, 401–414. https://doi.org/10.1139/cjfas-2018-0015
 
-100.	Thorson, J.T., Kristensen, K., 2016. Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fish. Res. 175, 66–74. https://doi.org/10.1016/j.fishres.2015.11.016
+100.	Thorson, J.T., Ianelli, J.N., Kotwicki, S., 2017b. The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish Fish. 18, 1073–1084. https://doi.org/10.1111/faf.12225
 
-101.	Thorson, J.T., Pinsky, M.L., Ward, E.J., 2016b. Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods Ecol. Evol. 7, 990–1002. https://doi.org/10.1111/2041-210X.12567
+101.	Thorson, J.T., Ianelli, J.N., Larsen, E.A., Ries, L., Scheuerell, M.D., Szuwalski, C., Zipkin, E.F., 2016a. Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Glob. Ecol. Biogeogr. 25, 1144–1158. https://doi.org/10.1111/geb.12464
 
-102.	Thorson, J.T., Rindorf, A., Gao, J., Hanselman, D.H., Winker, H., 2016c. Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc R Soc B 283, 20161853. https://doi.org/10.1098/rspb.2016.1853
+102.	Thorson, J.T., Kristensen, K., 2016. Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fish. Res. 175, 66–74. https://doi.org/10.1016/j.fishres.2015.11.016
 
-103.	Thorson, J.T., Scheuerell, M.D., Olden, J.D., Schindler, D.E., 2018. Spatial heterogeneity contributes more to portfolio effects than species variability in bottom-associated marine fishes. Proc R Soc B 285, 20180915. https://doi.org/10.1098/rspb.2018.0915
+103.	Thorson, J.T., Pinsky, M.L., Ward, E.J., 2016b. Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods Ecol. Evol. 7, 990–1002. https://doi.org/10.1111/2041-210X.12567
 
-104.	Thorson, J.T., Shelton, A.O., Ward, E.J., Skaug, H.J., 2015. Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES J. Mar. Sci. J. Cons. 72, 1297–1310. https://doi.org/10.1093/icesjms/fsu243
+104.	Thorson, J.T., Rindorf, A., Gao, J., Hanselman, D.H., Winker, H., 2016c. Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc R Soc B 283, 20161853. https://doi.org/10.1098/rspb.2016.1853
 
-105.	Timbs, J.R., Powell, E.N., Mann, R., 2019. Changes in the spatial distribution and anatomy of a range shift for the Atlantic surfclam Spisula solidissima in the Mid-Atlantic Bight and on Georges Bank. Mar. Ecol. Prog. Ser. 620, 77–97. https://doi.org/10.3354/meps12964
+105.	Thorson, J.T., Scheuerell, M.D., Olden, J.D., Schindler, D.E., 2018. Spatial heterogeneity contributes more to portfolio effects than species variability in bottom-associated marine fishes. Proc R Soc B 285, 20180915. https://doi.org/10.1098/rspb.2018.0915
 
-106.	Timbs, J.R., Powell, E.N., Mann, R., 2018. Assessment of the Relationship of Stock and Recruitment in the Atlantic Surfclam Spisula solidissima in the Northwestern Atlantic Ocean. J. Shellfish Res. 37, 965–978. https://doi.org/10.2983/035.037.0507
+106.	Thorson, J.T., Shelton, A.O., Ward, E.J., Skaug, H.J., 2015. Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES J. Mar. Sci. J. Cons. 72, 1297–1310. https://doi.org/10.1093/icesjms/fsu243
 
-107.	Tolimieri, N., Wallace, J., Haltuch, M., 2020. Spatio-temporal patterns in juvenile habitat for 13 groundfishes in the California Current Ecosystem. PLOS ONE 15, e0237996. https://doi.org/10.1371/journal.pone.0237996
+107.	Timbs, J.R., Powell, E.N., Mann, R., 2019. Changes in the spatial distribution and anatomy of a range shift for the Atlantic surfclam Spisula solidissima in the Mid-Atlantic Bight and on Georges Bank. Mar. Ecol. Prog. Ser. 620, 77–97. https://doi.org/10.3354/meps12964
 
-108.	Vert-pre, K.A., Trancart, T., Feunteun, E., 2020. Spatiotemporal patterns in marine fish and cephalopods communities across scales: using an autoregressive spatiotemporal clustering model. A study of fish and cephalopods of the Eastern English Channel. Cybium 44, 095–112. https://doi.org/10.26028/CYBIUM/2020-442-002
+108.	Timbs, J.R., Powell, E.N., Mann, R., 2018. Assessment of the Relationship of Stock and Recruitment in the Atlantic Surfclam Spisula solidissima in the Northwestern Atlantic Ocean. J. Shellfish Res. 37, 965–978. https://doi.org/10.2983/035.037.0507
 
-109.	Von Szalay, P.G., Kotwicki, S., Barnett, L.A.K., Rugolo, L.J., Ono, K., 2023. Reducing uncertainty in survey abundance estimates by considering alternative designs and estimators: a case study with 3 species in the Gulf of Alaska. Fish. Bull. 121, 50–66. https://doi.org/10.7755/FB.121.1-2.5
+109.	Tolimieri, N., Wallace, J., Haltuch, M., 2020. Spatio-temporal patterns in juvenile habitat for 13 groundfishes in the California Current Ecosystem. PLOS ONE 15, e0237996. https://doi.org/10.1371/journal.pone.0237996
 
-110.	Wells, B., Santora, J., Bizzarro, J., Billings, A., Brodeur, R., Daly, E., Field, J., Richerson, K., Thorson, J., 2023. Trophoscapes of predatory fish reveal biogeographic structuring of spatial dietary overlap and inform fisheries bycatch patterns. Mar. Ecol. Prog. Ser. https://doi.org/10.3354/meps14319
+110.	Vert-pre, K.A., Trancart, T., Feunteun, E., 2020. Spatiotemporal patterns in marine fish and cephalopods communities across scales: using an autoregressive spatiotemporal clustering model. A study of fish and cephalopods of the Eastern English Channel. Cybium 44, 095–112. https://doi.org/10.26028/CYBIUM/2020-442-002
 
-111.	Xu, H., Lennert-Cody, C.E., Maunder, M.N., Minte-Vera, C.V., 2019. Spatiotemporal dynamics of the dolphin-associated purse-seine fishery for yellowfin tuna (Thunnus albacares) in the eastern Pacific Ocean. Fish. Res. 213, 121–131. https://doi.org/10.1016/j.fishres.2019.01.013
+111.	Von Szalay, P.G., Kotwicki, S., Barnett, L.A.K., Rugolo, L.J., Ono, K., 2023. Reducing uncertainty in survey abundance estimates by considering alternative designs and estimators: a case study with 3 species in the Gulf of Alaska. Fish. Bull. 121, 50–66. https://doi.org/10.7755/FB.121.1-2.5
 
-112.	Yasumiishi, E.M., Cieciel, K., Andrews, A.G., Murphy, J., Dimond, J.A., 2020. Climate-related changes in the biomass and distribution of small pelagic fishes in the eastern Bering Sea during late summer, 2002-2018. Deep Sea Res. Part II Top. Stud. Oceanogr. 104907. https://doi.org/10.1016/j.dsr2.2020.104907
+112.	Wells, B., Santora, J., Bizzarro, J., Billings, A., Brodeur, R., Daly, E., Field, J., Richerson, K., Thorson, J., 2023. Trophoscapes of predatory fish reveal biogeographic structuring of spatial dietary overlap and inform fisheries bycatch patterns. Mar. Ecol. Prog. Ser. https://doi.org/10.3354/meps14319
 
-113.	Yazdanian, M., Kankaanpää, T., Itämies, J., Leinonen, R., Merckx, T., Pöyry, J., Sihvonen, P., Suuronen, A., Välimäki, P., Kivelä, S.M., n.d. Ecological and life-history traits predict temporal trends in biomass of boreal moths. Insect Conserv. Divers. n/a. https://doi.org/10.1111/icad.12657
+113.	Xu, H., Lennert-Cody, C.E., Maunder, M.N., Minte-Vera, C.V., 2019. Spatiotemporal dynamics of the dolphin-associated purse-seine fishery for yellowfin tuna (Thunnus albacares) in the eastern Pacific Ocean. Fish. Res. 213, 121–131. https://doi.org/10.1016/j.fishres.2019.01.013
 
-114.	幹彦甲斐, 洋平塚原, 緑橋本, 2021. 時空間統計モデルおよびrのパッケージvastの概要と国際水産資源への適用事例. 日本水産学会誌 advpub. https://doi.org/10.2331/suisan.20-00034
+114.	Yasumiishi, E.M., Cieciel, K., Andrews, A.G., Murphy, J., Dimond, J.A., 2020. Climate-related changes in the biomass and distribution of small pelagic fishes in the eastern Bering Sea during late summer, 2002-2018. Deep Sea Res. Part II Top. Stud. Oceanogr. 104907. https://doi.org/10.1016/j.dsr2.2020.104907
+
+115.	Yasumiishi, E.M., Cunningham, C.J., Farley Jr., E.V., Eisner, L.B., Strasburger, W.W., Dimond, J.A., Irvin, P., 2024. Biological and environmental covariates of juvenile sockeye salmon distribution and abundance in the southeastern Bering Sea, 2002–2018. Ecol. Evol. 14, e11195. https://doi.org/10.1002/ece3.11195
+
+116.	Yazdanian, M., Kankaanpää, T., Itämies, J., Leinonen, R., Merckx, T., Pöyry, J., Sihvonen, P., Suuronen, A., Välimäki, P., Kivelä, S.M., 2023. Ecological and life-history traits predict temporal trends in biomass of boreal moths. Insect Conserv. Divers. 16, 600–615. https://doi.org/10.1111/icad.12657
+
+117.	幹彦甲斐, 洋平塚原, 緑橋本, 2021. 時空間統計モデルおよびrのパッケージvastの概要と国際水産資源への適用事例. 日本水産学会誌 advpub. https://doi.org/10.2331/suisan.20-00034
+
+
 
