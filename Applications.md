@@ -119,6 +119,7 @@ Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_re
 27. Grüss, A., Moore, G., Pinkerton, M., Devine, J., 2022. VAST (vector autoregressive spatio-temporal) modelling of macrourid relative abundance in the Ross Sea region to support by-catch management (No. WG-FSA-2022/48). CCAMLR.
 28. Nishijima, S., Kanazawa, K., Ichinokawa, M., Yukami, R., Manabe, A., 2022. Standardizing monthly egg survey data as an abundance index for spawning stock biomass of chub mackerel in the Northwest Pacific (No. NPFC-2022-TWG CMSA06-WP10). North Pacific Fisheries Commission.
 29.  Sawada, K., Okuda, T., 2023. Improved VAST (vector autoregressive spatio-temporal) modelling of grenadier relative abundance in Subarea 48.6 (No. WG-FSA-2023/33). CCAMLR.
+30. Kai, M., 2024. Spatio-temporal model for CPUE standardization: Application to shortfin mako caught by Japanese offshore and distant water shallow-set longliner in the western and central North Pacific1 (No. ISC/23/SHARKWG-1/2). ISC Shark Working Group Workshop.
 
 
 ### Journal articles
