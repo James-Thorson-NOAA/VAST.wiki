@@ -47,7 +47,10 @@ I first list instances where VAST (or its precursors) was used and documented as
 40.  Yellowfin sole, North Pacific FMC, 2022 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/BSAIyfin.pdf), see Fig. 14/16/28)
 41.  Pacific cod, North Pacific FMC, 2022 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/EBSpcod.pdf), see Fig. 18-22)
 42.  Alaska pollock, North Pacific FMC, 2022 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2022/EBSPollock.pdf), see Fig. 14/20)
-43.  Black Sea Bass, New England FMC, 2023 ([link here](https://www.asmfc.org/uploads/file/65cbe54c2023_BSB_UNIT_RTWG_Report_V2_12_2_2023.pdf), see Fig. 3.2)
+43.  Pacific cod, North Pacific FMC, 2023 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2023/EBSpcod.pdf))
+44.  Alaska pollock, North Pacific FMC, 2023 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2023/EBSPollock.pdf))
+45.  Yellowfin sole, North Pacific FMC, 2023 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2023/BSAIyfin.pdf)) 
+46.  Black Sea Bass, New England FMC, 2023 ([link here](https://www.asmfc.org/uploads/file/65cbe54c2023_BSB_UNIT_RTWG_Report_V2_12_2_2023.pdf), see Fig. 3.2)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
