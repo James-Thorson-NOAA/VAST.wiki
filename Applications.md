@@ -74,6 +74,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 17.  Northern rockfish in Gulf of Alaska, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2021/GOAnork.pdf), see Fig. 10-2)
 18.  Dusky rockfish in Gulf of Alaska, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2021/GOAdusky.pdf), see Fig. 12-2)
 19.  Northern anchony in Central Subpopulation for US Management, California Current FMC, 2022 ([link here](https://repository.library.noaa.gov/view/noaa/45013/noaa_45013_DS1.pdf), see Fig. C4-C5)
+20.  George's Bank Haddock, New England FMC, 2022 ([link here](https://apps-nefsc.fisheries.noaa.gov/saw/sasi_files.php?year=2022&species_id=5&stock_id=1&review_type_id=5&info_type_id=-1&map_type_id=&filename=GBHaddock_Assessment_DRAFT_Text.pdf), Fig. 90-91)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
