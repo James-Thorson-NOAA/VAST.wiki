@@ -66,7 +66,8 @@ I first list instances where VAST (or its precursors) was used and documented as
 11. Cowcod, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Cowcod_Assessment_2019-10-24.pdf), see Fig. 18)
 12. Hake complex in South Africa: Estimating changes in survey catchability q for OMP robustness tests. ([link here](https://www.researchgate.net/publication/338505515_A_state-space_approach_to_approximate_changes_trawl_survey_catchability_for_Merluccius_paradoxus_and_M_capensis), p.
 12. Pacific cod in Gulf of Alaska, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/GOApollock.pdf), see Fig. 1A.8)
-13. Yellowfin sole in the Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/BSAIyfin.pdf), see e.g., 4.25)
+12.  Summer flounder in Northwest Atlantic, New England FMC, 2019 ([link here](https://repository.library.noaa.gov/view/noaa/22733), see Fig. A112)
+13. Yellowfin sole in the Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/BSAIyfin.pdf), see e.g., Fig. 4.25)
 14. Pacific cod in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApcod.pdf), see e.g. Appendix Fig. 2.1.5a)
 15.  Walleye pollock in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApollock.pdf), see e.g., Appendix Figure 1A.3a)
 16.  Yellowfin sole in Bering Sea, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIyfin.pdf), see Fig. 4.29)
