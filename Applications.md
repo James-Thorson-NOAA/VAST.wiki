@@ -128,6 +128,7 @@ Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_re
 30. Kai, M., 2024. Spatio-temporal model for CPUE standardization: Application to shortfin mako caught by Japanese offshore and distant water shallow-set longliner in the western and central North Pacific1 (No. ISC/23/SHARKWG-1/2). ISC Shark Working Group Workshop.
 31. Chang, F.C., Matsumoto, T., Park, H., Lim, J., Kwon, Y., Lee, S.I., Lauretta, M., Kitakado, T., 2024. STANDARDIZED YELLOWFIN TUNA CPUE OF THE MULTIPLE LONGLINE FLEETS BY VECTOR AUTOREGRESSIVE SPATIOTEMPORAL GLMM IN THE ATLANTIC OCEAN. Collect Vol Sci Pap ICCAT 81, 1–23.
 32. Kai, M., 2024. SPATIO-TEMPORAL MODEL FOR CPUE STANDARDIZATION: APPLICATION TO ATLANTIC BLUE MARLIN CAUGHT BY JAPANESE TUNA LONGLINE FISHERY FROM 1994 TO 2022. Collect Vol Sci Pap ICCAT 81, 1–17.
+33.  Ducharme-Barth, N.D., Kinney, M., Teo, S., Carvalho, F., 2024. Catch, length-frequency, and standardized CPUE of shortfin mako from the US Hawaiʻi longline fisheries through 2022.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
