@@ -51,6 +51,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 44.  Alaska pollock, North Pacific FMC, 2023 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2023/EBSPollock.pdf))
 45.  Yellowfin sole, North Pacific FMC, 2023 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2023/BSAIyfin.pdf)) 
 46.  Black Sea Bass, New England FMC, 2023 ([link here](https://www.asmfc.org/uploads/file/65cbe54c2023_BSB_UNIT_RTWG_Report_V2_12_2_2023.pdf), see Fig. 3.2)
+47. Spiny dogfish, Northeast Fisheries Science Center, 2023 ([link here](https://static1.squarespace.com/static/511cdc7fe4b00307a2628ac6/t/6532828ecdcba16dcfedb28d/1697809095147/g_Spiny_Dogfish_2022+RT+assessment+report.pdf))
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
