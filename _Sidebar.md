@@ -12,6 +12,7 @@
 1. [Surplus production models](https://github.com/James-Thorson-NOAA/VAST/wiki/Surplus-production)
 1. [Multispecies model of biological interactions](https://github.com/James-Thorson-NOAA/VAST/wiki/MICE-in-space)
 1. [Stream network models](https://github.com/James-Thorson-NOAA/VAST/wiki/Spatio-temporal-stream-network-models)
+1. [Probabilistic forecasts](https://github.com/James-Thorson-NOAA/VAST/wiki/Probabilistic-forecasts)
 
 **Usage demos:**
 * [Adding covariates](https://github.com/James-Thorson-NOAA/VAST/wiki/Specify-covariates-and-visualize-responses)
